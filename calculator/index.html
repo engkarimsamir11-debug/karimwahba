@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>حاسبة عائد الفندق | كريم وهبة</title>
+<meta name="description" content="حرّك الأرقام الخمسة بما يناسب مشروعك وشاهد فترة استرداد رأس مال فندقك.">
+<meta property="og:title" content="كم سنة حتى يرجع رأس مال فندقك؟"><meta property="og:description" content="حاسبة تقديرية لفترة استرداد الفندق، من كريم وهبة مهندس معماري."><meta name="twitter:card" content="summary_large_image">
+<style>*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:"Noto Sans Arabic","Segoe UI",Tahoma,"Helvetica Neue",Arial,sans-serif;color:#15101a;background:#fff;line-height:1.9;font-size:16px}
+h1,h2,h3,p{margin:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;background:#55298A;color:#fff;border-radius:4px;font-weight:700;font-size:16px;text-decoration:none}
+.btn.light{background:#fff;color:#55298A}
+.btn:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #b99be6;outline-offset:2px}
+.wrap{max-width:1040px;margin:0 auto}
+.label{font-size:13px;font-weight:700;color:#55298A;margin-bottom:8px}
+.label.l{color:#cdb6ee}
+h2{font-size:26px;line-height:1.5;font-weight:600;margin-bottom:24px}
+h2.l{color:#fff}
+h3{font-size:17px;font-weight:700;line-height:1.6;margin-bottom:6px}
+.p{font-size:15px;color:#4a4453;line-height:1.9}
+.p.l{color:#e2d8f0}
+.sec{padding:48px 24px}
+@media(min-width:768px){.sec{padding:72px 64px}h2{font-size:32px}}
+
+body{background:#f4f0f8}
+.top{background:#55298A;color:#fff;padding:36px 24px}
+.top .wrap{max-width:760px}
+.top h1{font-size:28px;line-height:1.5;font-weight:600;margin-bottom:10px}
+.top p{color:#e2d8f0;font-size:15px}
+.big{margin-top:18px;font-size:20px;font-weight:700}
+main{max-width:760px;margin:0 auto;padding:24px 16px 56px}
+.box{background:#fff;border-radius:4px;padding:22px;margin-bottom:16px;border:1px solid #e6e1ec}
+.box h2{font-size:20px;margin-bottom:16px}
+.f{margin-bottom:20px}.f:last-child{margin-bottom:0}
+.f label{display:flex;justify-content:space-between;gap:12px;font-weight:600;font-size:15px;margin-bottom:6px}
+.f output{color:#55298A;white-space:nowrap}
+input[type=range]{width:100%;height:44px;accent-color:#55298A;direction:rtl}
+.rows{display:grid;gap:0}.r{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid #eae9ea}.r:last-child{border-bottom:0}
+.r b{font-weight:700;white-space:nowrap;color:#55298A}.r small{display:block;color:#6b6475;font-size:13px}
+.box ol{margin:0;padding-inline-start:20px}.box li{margin-bottom:8px}
+.foot{margin-top:24px;font-size:12px;color:#6b6475}
+</style></head><body>
+<div class="top"><div class="wrap"><h1>كم سنة حتى يرجع رأس مال فندقك؟</h1><p>حرّك الأرقام الخمسة بما يناسب مشروعك وشاهد فترة الاسترداد تتغير مباشرة. القيم الأولية أمثلة للتجربة وليست أرقام سوق.</p><p class="big" id="head"></p></div></div>
+<main>
+<section class="box"><h2>أرقام مشروعك</h2><div class="f"><label for="rooms"><span>عدد الغرف</span><output id="o_rooms" dir="auto"></output></label><input type="range" id="rooms" min="10" max="300" value="60" step="1"></div><div class="f"><label for="adr"><span>سعر الليلة للغرفة (ريال)</span><output id="o_adr" dir="auto"></output></label><input type="range" id="adr" min="150" max="1500" value="450" step="10"></div><div class="f"><label for="occ"><span>نسبة الإشغال السنوية</span><output id="o_occ" dir="auto"></output></label><input type="range" id="occ" min="30" max="90" value="60" step="1"></div><div class="f"><label for="cost"><span>تكلفة الغرفة الواحدة شاملة الأرض والتأثيث (ريال)</span><output id="o_cost" dir="auto"></output></label><input type="range" id="cost" min="150000" max="800000" value="400000" step="10000"></div><div class="f"><label for="margin"><span>هامش الربح التشغيلي من إيراد الغرف</span><output id="o_margin" dir="auto"></output></label><input type="range" id="margin" min="15" max="50" value="35" step="1"></div></section>
+<section class="box"><h2>النتيجة</h2><div class="rows" id="res"></div></section>
+<section class="box"><h2>لو تغيّر الإشغال</h2><div class="rows" id="sens"></div><p class="p" style="margin-top:14px">الإشغال هو أكثر رقم يغيّر الاسترداد. لذلك أبدأ كل مشروع بسؤال: كم غرفة تحتاج فعلاً لتصل لهذا الإشغال؟</p></section>
+<section class="box"><h2>ما لا تحسبه هذه الحاسبة</h2><ol class="p"><li>تحسب إيراد الغرف فقط. المطعم وقاعة الاجتماعات والخدمات الأخرى غير داخلة.</li><li>لا تشمل تكلفة التمويل ولا الضرائب والزكاة.</li><li>تفترض إشغالاً ثابتاً طوال السنة، والواقع فيه مواسم وفترة تشغيل أولى أبطأ.</li><li>تكلفة الغرفة وهامش الربح يختلفان بحسب التصنيف والموقع والتشغيل. استبدل القيم الأولية بأرقامك.</li></ol></section>
+<section class="box"><h2>الخطوة التالية</h2><p class="p" style="margin-bottom:16px">أرسل لي أرقامك على واتساب وأراجعها معك: هل التصميم المقترح يحقق الإشغال المطلوب، وأين تقل التكلفة دون أن تتأثر التجربة.</p><a class="btn" href="https://wa.me/966537243748?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B+%D9%85.+%D9%83%D8%B1%D9%8A%D9%85%D8%8C+%D8%AD%D8%B3%D8%A8%D8%AA+%D8%A7%D9%84%D8%B9%D8%A7%D8%A6%D8%AF+%D8%A7%D9%84%D9%85%D8%AA%D9%88%D9%82%D8%B9+%D9%84%D9%81%D9%86%D8%AF%D9%82%D9%8A+%D9%88%D8%A3%D8%B1%D9%8A%D8%AF+%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9+%D8%A7%D9%84%D8%A3%D8%B1%D9%82%D8%A7%D9%85+%D9%85%D8%B9%D9%83.">أرسل أرقامك لـ م. كريم وهبة على واتساب</a></section>
+<p class="foot">حاسبة تقديرية، ليست دراسة جدوى ولا وعداً بعائد. <a href="../" style="color:#55298A">كريم وهبة، مهندس معماري</a></p>
+</main>
+<script>
+var U={'rooms': 'غرفة', 'adr': 'ريال', 'occ': 'بالمئة', 'cost': 'ريال', 'margin': 'بالمئة'};
+function fmt(n){return Math.round(n).toLocaleString('en-US')}
+function fm(n){return (n/1e6).toFixed(1)}
+function pb(rooms,adr,occ,cost,m){var rev=rooms*adr*365*(occ/100),pr=rev*(m/100),inv=rooms*cost;return{rev:rev,pr:pr,inv:inv,y:pr>0?inv/pr:Infinity}}
+function yt(y){return isFinite(y)?y.toFixed(1)+' سنة':'لا يسترد'}
+function row(n,d,v){return '<div class="r"><div>'+n+'<small>'+d+'</small></div><b>'+v+'</b></div>'}
+function g(i){return +document.getElementById(i).value}
+function upd(){
+ var rooms=g('rooms'),adr=g('adr'),occ=g('occ'),cost=g('cost'),m=g('margin');
+ ['rooms','adr','occ','cost','margin'].forEach(function(i){var v=g(i);document.getElementById('o_'+i).textContent=(i=='adr'||i=='cost'?fmt(v):v)+' '+(i=='rooms'?'غرفة':U[i])});
+ var r=pb(rooms,adr,occ,cost,m),lo=pb(rooms,adr,Math.max(occ-10,5),cost,m),hi=pb(rooms,adr,Math.min(occ+10,95),cost,m);
+ document.getElementById('head').textContent='فترة الاسترداد: '+yt(r.y);
+ document.getElementById('res').innerHTML=row('إجمالي الاستثمار','عدد الغرف في تكلفة الغرفة',fm(r.inv)+' مليون ريال')+row('إيراد الغرف في السنة','الغرف × السعر × 365 × الإشغال',fm(r.rev)+' مليون ريال')+row('الربح التشغيلي في السنة','الإيراد × الهامش',fm(r.pr)+' مليون ريال')+row('إيراد الغرفة المتاحة في الليلة','السعر × الإشغال',fmt(adr*occ/100)+' ريال')+row('فترة الاسترداد','الاستثمار ÷ الربح السنوي',yt(r.y));
+ document.getElementById('sens').innerHTML=row('إشغال أقل بعشر نقاط','',yt(lo.y))+row('إشغالك الحالي','',yt(r.y))+row('إشغال أعلى بعشر نقاط','',yt(hi.y));
+}
+document.querySelectorAll('input[type=range]').forEach(function(e){e.addEventListener('input',upd)});upd();
+</script></body></html>
