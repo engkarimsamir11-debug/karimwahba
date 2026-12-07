@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>حاسبة عائد الفندق | كريم وهبة</title>
-<meta name="description" content="حرّك الأرقام الخمسة بما يناسب مشروعك وشاهد فترة استرداد رأس مال فندقك.">
-<meta property="og:title" content="كم سنة حتى يرجع رأس مال فندقك؟"><meta property="og:description" content="حاسبة تقديرية لفترة استرداد الفندق، من كريم وهبة مهندس معماري."><meta name="twitter:card" content="summary_large_image">
+<title>حاسبة سعر العطاء | كريم وهبة</title>
+<meta name="description" content="احسب سعر عطاءك وهامشك من التكلفة المباشرة، وشوف الهامش بيمشي فين لو التكلفة زادت في التنفيذ.">
+<meta property="og:title" content="سعر العطاء قبل ما تقدّمه"><meta property="og:description" content="احسب سعر عطاءك وهامشك من التكلفة المباشرة، وشوف الهامش بيمشي فين لو التكلفة زادت في التنفيذ."><meta name="twitter:card" content="summary_large_image">
 <style>*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
 body{margin:0;font-family:"Noto Sans Arabic","Segoe UI",Tahoma,"Helvetica Neue",Arial,sans-serif;color:#15101a;background:#fff;line-height:1.9;font-size:16px}
 h1,h2,h3,p{margin:0}
@@ -38,30 +38,39 @@ input[type=range]{width:100%;height:44px;accent-color:#55298A;direction:rtl}
 .box ol{margin:0;padding-inline-start:20px}.box li{margin-bottom:8px}
 .foot{margin-top:24px;font-size:12px;color:#6b6475}
 </style></head><body>
-<div class="top"><div class="wrap"><h1>كم سنة حتى يرجع رأس مال فندقك؟</h1><p>حرّك الأرقام الخمسة بما يناسب مشروعك وشاهد فترة الاسترداد تتغير مباشرة. القيم الأولية أمثلة للتجربة وليست أرقام سوق.</p><p class="big" id="head"></p></div></div>
+<div class="top"><div class="wrap"><h1>سعر العطاء قبل ما تقدّمه</h1><p>دخّل أرقامك، وشوف سعر العطاء والهامش، وشوف الهامش بيمشي فين لو التكلفة زادت في التنفيذ. القيم الأولية أمثلة للتجربة وليست أرقام سوق.</p><p class="big" id="head"></p></div></div>
 <main>
-<section class="box"><h2>أرقام مشروعك</h2><div class="f"><label for="rooms"><span>عدد الغرف</span><output id="o_rooms" dir="auto"></output></label><input type="range" id="rooms" min="10" max="300" value="60" step="1"></div><div class="f"><label for="adr"><span>سعر الليلة للغرفة (ريال)</span><output id="o_adr" dir="auto"></output></label><input type="range" id="adr" min="150" max="1500" value="450" step="10"></div><div class="f"><label for="occ"><span>نسبة الإشغال السنوية</span><output id="o_occ" dir="auto"></output></label><input type="range" id="occ" min="30" max="90" value="60" step="1"></div><div class="f"><label for="cost"><span>تكلفة الغرفة الواحدة شاملة الأرض والتأثيث (ريال)</span><output id="o_cost" dir="auto"></output></label><input type="range" id="cost" min="150000" max="800000" value="400000" step="10000"></div><div class="f"><label for="margin"><span>هامش الربح التشغيلي من إيراد الغرف</span><output id="o_margin" dir="auto"></output></label><input type="range" id="margin" min="15" max="50" value="35" step="1"></div></section>
-<section class="box"><h2>النتيجة</h2><div class="rows" id="res"></div></section>
-<section class="box"><h2>لو تغيّر الإشغال</h2><div class="rows" id="sens"></div><p class="p" style="margin-top:14px">الإشغال هو أكثر رقم يغيّر الاسترداد. لذلك أبدأ كل مشروع بسؤال: كم غرفة تحتاج فعلاً لتصل لهذا الإشغال؟</p></section>
-<section class="box"><h2>ما لا تحسبه هذه الحاسبة</h2><ol class="p"><li>تحسب إيراد الغرف فقط. المطعم وقاعة الاجتماعات والخدمات الأخرى غير داخلة.</li><li>لا تشمل تكلفة التمويل ولا الضرائب والزكاة.</li><li>تفترض إشغالاً ثابتاً طوال السنة، والواقع فيه مواسم وفترة تشغيل أولى أبطأ.</li><li>تكلفة الغرفة وهامش الربح يختلفان بحسب التصنيف والموقع والتشغيل. استبدل القيم الأولية بأرقامك.</li></ol></section>
-<section class="box"><h2>الخطوة التالية</h2><p class="p" style="margin-bottom:16px">أرسل لي أرقامك على واتساب وأراجعها معك: هل التصميم المقترح يحقق الإشغال المطلوب، وأين تقل التكلفة دون أن تتأثر التجربة.</p><a class="btn" href="https://wa.me/966537243748?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B+%D9%85.+%D9%83%D8%B1%D9%8A%D9%85%D8%8C+%D8%AD%D8%B3%D8%A8%D8%AA+%D8%A7%D9%84%D8%B9%D8%A7%D8%A6%D8%AF+%D8%A7%D9%84%D9%85%D8%AA%D9%88%D9%82%D8%B9+%D9%84%D9%81%D9%86%D8%AF%D9%82%D9%8A+%D9%88%D8%A3%D8%B1%D9%8A%D8%AF+%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9+%D8%A7%D9%84%D8%A3%D8%B1%D9%82%D8%A7%D9%85+%D9%85%D8%B9%D9%83.">أرسل أرقامك لـ م. كريم وهبة على واتساب</a></section>
-<p class="foot"><a href="../objections/" style="color:#55298A">10 اعتراضات وردّي عليها</a> &nbsp;|&nbsp; <a href="../booking/" style="color:#55298A">احجز 15 دقيقة</a></p><p class="foot">حاسبة تقديرية، ليست دراسة جدوى ولا وعداً بعائد. <a href="../" style="color:#55298A">كريم وهبة، مهندس معماري</a></p>
+<section class="box"><h2>أرقام مشروعك</h2><div class="f"><label for="direct"><span>التكلفة المباشرة: مواد + عمالة + معدات (ريال)</span><output id="o_direct" dir="auto"></output></label><input type="range" id="direct" min="100000" max="20000000" value="1000000" step="50000"></div><div class="f"><label for="oh"><span>مصاريف غير مباشرة (% من التكلفة المباشرة)</span><output id="o_oh" dir="auto"></output></label><input type="range" id="oh" min="0" max="40" value="12" step="1"></div><div class="f"><label for="waste"><span>هالك واحتياطي (% من التكلفة المباشرة)</span><output id="o_waste" dir="auto"></output></label><input type="range" id="waste" min="0" max="25" value="5" step="1"></div><div class="f"><label for="margin"><span>هامش الربح (% من إجمالي التكلفة)</span><output id="o_margin" dir="auto"></output></label><input type="range" id="margin" min="0" max="40" value="10" step="1"></div><div class="f"><label for="vat"><span>ضريبة القيمة المضافة (%)</span><output id="o_vat" dir="auto"></output></label><input type="range" id="vat" min="0" max="20" value="15" step="1"></div></section>
+<section class="box"><h2>بناء سعر العطاء</h2><div class="rows" id="res"></div></section>
+<section class="box"><h2>لو التكلفة زادت في التنفيذ</h2><div class="rows" id="sens"></div><p class="p" style="margin-top:14px">التكلفة المباشرة في العطاء رقم افتراضي. اللي بيحصل في الموقع إنها بتزيد. السطور دي بتقول لك ربحك بعد الزيادة، وتعرف الرقم اللي لو عدّيته العطاء بيبقى خسارة.</p></section>
+<section class="box"><h2>ما لا تحسبه هذه الحاسبة</h2><ol class="p"><li>ما بتحسبش تكلفة التمويل، ولا غرامات التأخير، ولا الضمان المحتجز.</li><li>الهالك والاحتياطي والمصاريف غير المباشرة أرقامك أنت، مش أرقام سوق.</li><li>الحاسبة مش بديل عن الحصر: لو الكمية نفسها غلط، النسب مش هتنقذ السعر.</li><li>النسب بتتوزّع على إجمالي التكلفة، مش على بنود مختلفة بمصاريف مختلفة.</li></ol></section>
+<section class="box"><h2>الخطوة التالية</h2><p class="p" style="margin-bottom:16px">ابعتلي المخطط أو ملف المناقصة على واتساب، وأراجع معك البنود اللي لو نقصت هتقلب السعر.</p><a class="btn" href="https://wa.me/966537243748?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%85.%20%D9%83%D8%B1%D9%8A%D9%85%D8%8C%20%D8%AD%D8%B3%D8%A8%D8%AA%20%D8%B3%D8%B9%D8%B1%20%D8%A7%D9%84%D8%B9%D8%B7%D8%A7%D8%A1%20%D9%88%D8%A3%D8%B1%D9%8A%D8%AF%20%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9%20%D8%A7%D9%84%D8%A3%D8%B1%D9%82%D8%A7%D9%85%20%D9%85%D8%B9%D9%83.">أرسل ملف المناقصة لـ م. كريم وهبة على واتساب</a></section>
+<p class="foot"><a href="../objections/" style="color:#55298A">10 اعتراضات وردّي عليها</a> &nbsp;|&nbsp; <a href="../booking/" style="color:#55298A">احجز 15 دقيقة</a></p><p class="foot">أداة حساب، مش تسعير لمشروعك ولا عرض سعر. <a href="../" style="color:#55298A">كريم وهبة، مهندس معماري</a></p>
 </main>
 <script>
-var U={'rooms': 'غرفة', 'adr': 'ريال', 'occ': 'بالمئة', 'cost': 'ريال', 'margin': 'بالمئة'};
 function fmt(n){return Math.round(n).toLocaleString('en-US')}
-function fm(n){return (n/1e6).toFixed(1)}
-function pb(rooms,adr,occ,cost,m){var rev=rooms*adr*365*(occ/100),pr=rev*(m/100),inv=rooms*cost;return{rev:rev,pr:pr,inv:inv,y:pr>0?inv/pr:Infinity}}
-function yt(y){return isFinite(y)?y.toFixed(1)+' سنة':'لا يسترد'}
-function row(n,d,v){return '<div class="r"><div>'+n+'<small>'+d+'</small></div><b>'+v+'</b></div>'}
 function g(i){return +document.getElementById(i).value}
+function row(n,d,v){return '<div class="r"><div>'+n+'<small>'+d+'</small></div><b>'+v+'</b></div>'}
+function calc(d,oh,w,mg,vat){var wv=d*w/100,ov=d*oh/100,t=d+wv+ov,p=t*mg/100,pr=t+p,tx=pr*vat/100;return{wv:wv,ov:ov,t:t,p:p,pr:pr,tx:tx,pa:pr+tx}}
 function upd(){
- var rooms=g('rooms'),adr=g('adr'),occ=g('occ'),cost=g('cost'),m=g('margin');
- ['rooms','adr','occ','cost','margin'].forEach(function(i){var v=g(i);document.getElementById('o_'+i).textContent=(i=='adr'||i=='cost'?fmt(v):v)+' '+(i=='rooms'?'غرفة':U[i])});
- var r=pb(rooms,adr,occ,cost,m),lo=pb(rooms,adr,Math.max(occ-10,5),cost,m),hi=pb(rooms,adr,Math.min(occ+10,95),cost,m);
- document.getElementById('head').textContent='فترة الاسترداد: '+yt(r.y);
- document.getElementById('res').innerHTML=row('إجمالي الاستثمار','عدد الغرف في تكلفة الغرفة',fm(r.inv)+' مليون ريال')+row('إيراد الغرف في السنة','الغرف × السعر × 365 × الإشغال',fm(r.rev)+' مليون ريال')+row('الربح التشغيلي في السنة','الإيراد × الهامش',fm(r.pr)+' مليون ريال')+row('إيراد الغرفة المتاحة في الليلة','السعر × الإشغال',fmt(adr*occ/100)+' ريال')+row('فترة الاسترداد','الاستثمار ÷ الربح السنوي',yt(r.y));
- document.getElementById('sens').innerHTML=row('إشغال أقل بعشر نقاط','',yt(lo.y))+row('إشغالك الحالي','',yt(r.y))+row('إشغال أعلى بعشر نقاط','',yt(hi.y));
+ var d=g('direct'),oh=g('oh'),w=g('waste'),mg=g('margin'),vat=g('vat');
+ document.getElementById('o_direct').textContent=fmt(d)+' ريال';
+ document.getElementById('o_oh').textContent=oh+'%';
+ document.getElementById('o_waste').textContent=w+'%';
+ document.getElementById('o_margin').textContent=mg+'%';
+ document.getElementById('o_vat').textContent=vat+'%';
+ var r=calc(d,oh,w,mg,vat);
+ document.getElementById('head').textContent='سعر العطاء قبل الضريبة: '+fmt(r.pr)+' ريال';
+ document.getElementById('res').innerHTML=row('التكلفة المباشرة','مواد + عمالة + معدات',fmt(d)+' ريال')+row('الهالك والاحتياطي',w+'% من التكلفة المباشرة',fmt(r.wv)+' ريال')+row('المصاريف غير المباشرة',oh+'% من التكلفة المباشرة',fmt(r.ov)+' ريال')+row('إجمالي التكلفة','المباشرة + الهالك + غير المباشرة',fmt(r.t)+' ريال')+row('هامش الربح',mg+'% من إجمالي التكلفة',fmt(r.p)+' ريال')+row('سعر العطاء قبل الضريبة','إجمالي التكلفة + الهامش',fmt(r.pr)+' ريال')+row('الضريبة',vat+'% من سعر العطاء',fmt(r.tx)+' ريال')+row('سعر العطاء بعد الضريبة','الرقم اللي بيتقدم في العرض',fmt(r.pa)+' ريال')+row('نسبة الربح من السعر','الهامش ÷ سعر العطاء قبل الضريبة',(r.p/r.pr*100).toFixed(1)+'%');
+ var s='';
+ [5,10,20].forEach(function(x){
+  var n=calc(d*(1+x/100),oh,w,mg,vat), p=r.pr-n.t, pc=p/r.pr*100, lbl, val;
+  if(p>0){lbl='ربحك بعد الزيادة';val=fmt(p)+' ريال ('+pc.toFixed(1)+'% من السعر)'}
+  else if(Math.round(p)===0){lbl='تعادل: التكلفة = سعر العطاء';val='صفر ربح'}
+  else {lbl='خسارة بعد الزيادة';val='خسارة '+fmt(-p)+' ريال'}
+  s+=row('زيادة '+x+'% في التكلفة المباشرة', lbl, val);
+ });
+ document.getElementById('sens').innerHTML=s;
 }
 document.querySelectorAll('input[type=range]').forEach(function(e){e.addEventListener('input',upd)});upd();
 </script></body></html>
